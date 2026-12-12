@@ -1,5 +1,5 @@
 
-henrygd/beszel
+henrygd/beszel:latest
 #eclipse-temurin:17-jre-jammy
 #nousresearch/hermes-agent:latest
 # kafka 3.9.0 
